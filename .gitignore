@@ -1,0 +1,24 @@
+# STM32CubeIDE build folders
+Debug/
+Release/
+build/
+
+# IDE settings
+.settings/
+.metadata/
+
+# Backup files
+*.swp
+*.bak
+*.tmp
+
+# Object files
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Generated files
+*.lst
+*.gch
